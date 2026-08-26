@@ -1,3 +1,5 @@
+
+
 # Sveltekit + Payload CMS Starter Kit
 
 This is a simple boilerplate to get started with Sveltekit & Payload CMS 3.0.
@@ -45,3 +47,5 @@ pnpm db && pnpm dev
 ```bash
 pnpm prod
 ```
+
+To stop the production containers, run `pnpm down`.
